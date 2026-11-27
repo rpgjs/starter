@@ -15,7 +15,7 @@
     "@canvasengine/compiler": "2.5.0",
     "@vitejs/plugin-vue": "^6.0.11",
     "path-browserify": "^1.0.1",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "private": true,
   "dependencies": {

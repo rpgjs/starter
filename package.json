@@ -14,7 +14,7 @@
     "@canvasengine/compiler": "2.5.0",
     "@rpgjs/testing": "5.0.6",
     "@rpgjs/vite": "5.0.6",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vitest": "^5.1.2"
   },
   "dependencies": {

@@ -13,22 +13,22 @@ importers:
         version: 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
       '@rpgjs/action-battle':
         specifier: 5.3.2
-        version: 5.3.2(73281644ad8516d70e0336434a1814c5)
+        version: 5.3.2(0f6361cfeb9184ded3876c6456013fd0)
       '@rpgjs/client':
         specifier: 5.5.2
-        version: 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+        version: 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common':
         specifier: 5.3.2
         version: 5.3.2(react@19.2.4)
       '@rpgjs/server':
         specifier: 5.4.2
-        version: 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+        version: 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/studio':
         specifier: 5.5.2
-        version: 5.5.2(555f23164842bec5ed5844b0205b6ef6)
+        version: 5.5.2(61c1be94a21f54385e96bedfdb77d9ee)
       '@rpgjs/tiledmap':
         specifier: 5.0.4
-        version: 5.0.4(73281644ad8516d70e0336434a1814c5)
+        version: 5.0.4(0f6361cfeb9184ded3876c6456013fd0)
       '@rpgjs/ui-css':
         specifier: 5.3.1
         version: 5.3.1
@@ -43,23 +43,23 @@ importers:
         version: 8.23.0
       vite-plugin-dts:
         specifier: ^5.1.2
-        version: 5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.4.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+        version: 5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.5.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
     devDependencies:
       '@canvasengine/compiler':
         specifier: 2.5.0
         version: 2.5.0(@types/node@25.9.4)(esbuild@0.27.3)
       '@rpgjs/testing':
         specifier: 5.0.7
-        version: 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+        version: 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/vite':
         specifier: 5.0.7
-        version: 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.4.0)(rollup@4.59.0)
+        version: 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.5.0)(rollup@4.59.0)
       vite:
-        specifier: ^8.4.3
-        version: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+        specifier: ^8.4.4
+        version: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+        version: 5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
 
 packages:
 
@@ -342,8 +342,8 @@ packages:
   '@microsoft/tsdoc@0.16.0':
     resolution: {integrity: sha512-xgAyonlVVS+q7Vc7qLW0UrJU7rSFcETRWsqdXZtjzRU8dF+6CkozTK4V4y1LwOX7j8r/vHphjDeMeGI4tNGeGA==}
 
-  '@oxc-project/types@0.161.0':
-    resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
+  '@oxc-project/types@0.162.0':
+    resolution: {integrity: sha512-SVukuGasuFVkkizEZzNKauDslMfxkN7zxH/62XF81EBwOutSbuiR+ZfhUNB5ub3qPou2Wdr0Pho2Q5fGal2hLQ==}
 
   '@peggyjs/from-mem@3.1.3':
     resolution: {integrity: sha512-LLlgtfXIaeYXoOYovOI0spLM8ZXaqkAlmcRRrLzHJzLMqkU6Sw0R4KMoCoHx1PjaP815pSCBlS+BN6aD8t1Jgg==}
@@ -361,103 +361,103 @@ packages:
       pixi.js: ^8.2.6
       react: '>=19.0.0'
 
-  '@rolldown/binding-android-arm-eabi@1.4.0':
-    resolution: {integrity: sha512-XvouOmCwiV6erLhn4u3gtzT3RE/tXmtG+0HS4r7t1sbUmSLzK4ZUsi8/dexfb/jGEgmjdh+9vWjsOz6pjpHw0Q==}
+  '@rolldown/binding-android-arm-eabi@1.5.0':
+    resolution: {integrity: sha512-mVGBvtgeA4lVt+S5Cpd9fz+E/bzJTCSZkI+LX+SEayvqIR9LtN8Ue2WccYM2AOx7t4ggsEUmMi/OQt+xmqmlew==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
 
-  '@rolldown/binding-android-arm64@1.4.0':
-    resolution: {integrity: sha512-Yp+iVZ3jPyljcLjH+0uJvcWZ4Gn92+hSoWyEJ76YL7LlPT1D5jxIdhi7tFdAJcszVVHn0bE3XnjWtoeMrQnGjA==}
+  '@rolldown/binding-android-arm64@1.5.0':
+    resolution: {integrity: sha512-TYYECfZutFXbiIMLROVB0p//ZZp6NiyCxLwdICKL1ePQjG5ruTCznQCJfy4YiM/dRnTntGKeCsawUGK5sJOyXw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@rolldown/binding-darwin-arm64@1.4.0':
-    resolution: {integrity: sha512-vROGxLbehwpEJznzoVmAt6unArrRCBVTXAaBnldxHCASDhenMULoPjqZzkWwnQ3/20C/pERj/adTTr9PQynl6w==}
+  '@rolldown/binding-darwin-arm64@1.5.0':
+    resolution: {integrity: sha512-/cjoSJ0hlNkhQXGFBLj1XYqBx8LuxSomWroAO4++ilW2hlq9kIwQuaipj2FZEqJEYNPFobDAYTdmKwPz3+lt0w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@rolldown/binding-darwin-x64@1.4.0':
-    resolution: {integrity: sha512-A12NhHpNYUBQn6zyQ3Di58VvGdcJID2Knd0+fjOiEA9AnOYl/A4D61skc/J/2DNU4XUB6v59ALhuJQwPUFxXXw==}
+  '@rolldown/binding-darwin-x64@1.5.0':
+    resolution: {integrity: sha512-dPlXQVriHhueYf8+E4q9SpvRZx3lpYyCcMjjMhpOQUPwLS9s98RlrzAAUrS/9w2IjZV2lKpKVg7618Nij+Quyw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@rolldown/binding-freebsd-x64@1.4.0':
-    resolution: {integrity: sha512-JQEGbCIyh3JiOZwWd4R4AJUSo0g6f4jdsJIkgFizVqw/57rc8j4a3VAw8gJUehSXTH0ZDPSUJWTvuexqZj63lQ==}
+  '@rolldown/binding-freebsd-x64@1.5.0':
+    resolution: {integrity: sha512-IqXtiHXyrlUj/pXRIJj4TQV3jQTAQp9OPD5axSTsRWXMwCxC6G73nQlPOGw6L9hVdoc7W6SmcBGlpufBdbL70Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@rolldown/binding-linux-arm-gnueabihf@1.4.0':
-    resolution: {integrity: sha512-uIqIOaVL+fXepn9456vCfc6kd1Vej9juCiQHP55tifjtKOvl6k4zVTeEUNcJUHXCSSmDgcTuvMtQU8o9SaDQrQ==}
+  '@rolldown/binding-linux-arm-gnueabihf@1.5.0':
+    resolution: {integrity: sha512-osVxlPHDj4eazfX13w6ZFE258WhXjA6cvLX5gL+yoB+xg3dv1eSgO4fWywpCHbJBIuzKzbq6a53OsEBLsch9YA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@rolldown/binding-linux-arm64-gnu@1.4.0':
-    resolution: {integrity: sha512-OLLIjbthXdV25tvt0t/Jg1lOQb3BIIBRd3FwBpIR8w5pLJW5RkWwEEU6izcmh8kTBFOz79MKukqNrt5BNuYLCw==}
+  '@rolldown/binding-linux-arm64-gnu@1.5.0':
+    resolution: {integrity: sha512-pzi7JtsrlMqIX0n4QJkU5hkJbAGhr3LXkrZB6RmUvKdTZ7YS7Wwg7A/SC/fa7Frz/1iofd1RPl2U/u2SaoiPzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-arm64-musl@1.4.0':
-    resolution: {integrity: sha512-m82cq/8eVjEwNHiqY50PWlMUH7H41PJVuj4B5i6oHjRLvst5uelqfE4ssd+pOcRW0bFn4cyzZ50gXimZghlwSg==}
+  '@rolldown/binding-linux-arm64-musl@1.5.0':
+    resolution: {integrity: sha512-e080M1+iChdjPXk+1wDjGu2M2D7tzr8v1K/JQQYiw/iWNhqACSLBRsiMlJtAEg4uuLvGrR4z+7A7p4EwtIEK4Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rolldown/binding-linux-ppc64-gnu@1.4.0':
-    resolution: {integrity: sha512-PE0c4F0YSFEu8Ce0QnCoI63gtFQqT2WrJM2PGN3lcR0iXL6CNLMx9h2NrGf4nOWurIvjKBUx8SJ0ol11jNvj+Q==}
+  '@rolldown/binding-linux-ppc64-gnu@1.5.0':
+    resolution: {integrity: sha512-IGQJ85f2ektUMPYc7rIgSsDRjrW2J4bewSCEQR2YO8HIBoz+GSSHlhD57OlwclERsltLQ6UlzdmxsHnX1CqGvQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-s390x-gnu@1.4.0':
-    resolution: {integrity: sha512-dZdyz6Jopus+HPoGUnFu+y2zJoBdueWw+WV1B3nOaKi//sUnxp6gjLNYlb/srfPnFR/aSX4n3JbdhclzZgDRDA==}
+  '@rolldown/binding-linux-s390x-gnu@1.5.0':
+    resolution: {integrity: sha512-PvqQAdEbiyKHgEiXbFrMBcSrbq0wpNcL4Iex4oPrMnm0eVTRIrTPVC8K5ddkaZd0xre3On/T5WlStSbQ/CRFfg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-x64-gnu@1.4.0':
-    resolution: {integrity: sha512-ORhO42q6+vHmpu9jns2WB3WoBYGLJLJYqtFJLRow0J+WqdGls0W6WTfYIPS6U0/j4JRzkcdH/KEAi1Pa83mcjQ==}
+  '@rolldown/binding-linux-x64-gnu@1.5.0':
+    resolution: {integrity: sha512-5XRt2SsptsnJjGxudl25GNGj4+KQsnP3HuBiOnjspqwwwREz0kaYE5G1IbjrGp6KAWI7iV8AnwA73/Xaw5m5nw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-x64-musl@1.4.0':
-    resolution: {integrity: sha512-7vfFdVAExGFf2Kh9RDJKtID/M/p/BDohXjWXHonANmFu+cPgYqpTFjsm7KgBkKnBo1LYcz4yTn1QISl+W9GGzw==}
+  '@rolldown/binding-linux-x64-musl@1.5.0':
+    resolution: {integrity: sha512-j8wB+JsyOAE4XqaAxWTRPcISliktBN9BJAGNwt5uw1UNzJCGrxb0R24iqEiTbW7oH9pqSP5Q6R6y9Sz+es6mlA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rolldown/binding-openharmony-arm64@1.4.0':
-    resolution: {integrity: sha512-xR9cPk5OrPYlvVfbnI9VdomeeGweeuVAlcZ+KepplkhRkmG3+ySWW7tAvdPCfH0qXprZUSYUrK5zeGH8/YsyEw==}
+  '@rolldown/binding-openharmony-arm64@1.5.0':
+    resolution: {integrity: sha512-bKG7Fa7UMZ6krZf1Ax7mlfJkNoGJw1N8qaivPBJ8iCZ95wEshSeYSL1G3LCO5YwFCXNEy09NUh0gcmD2onJVZw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
 
-  '@rolldown/binding-wasm32-wasi@1.4.0':
-    resolution: {integrity: sha512-Bi7qc/VJz4duyeXTJ1nI0HO/D+maonNcInrCFx3llXWWVJvZWRWpWUPNnGcdmf9X+cZtX0vJaFWC7dVUKFGpvw==}
+  '@rolldown/binding-wasm32-wasi@1.5.0':
+    resolution: {integrity: sha512-s1/VxbWvRYVtP7VpkngKOENCl6XNEmEUGNiy0TmKWQAcSYdF7ZFv3i51JsSrDzlBGUXHQQTxe/1U9QH49WmlgQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
-  '@rolldown/binding-win32-arm64-msvc@1.4.0':
-    resolution: {integrity: sha512-/MMbq8Mi+juPmbS28EBuGF9ehP3iN2ExyxuZFae8msWHV0bOsxGD4/9GS/awOTy351CakTPUMBWRHFXdKYjFgw==}
+  '@rolldown/binding-win32-arm64-msvc@1.5.0':
+    resolution: {integrity: sha512-fblbb5Su2SjbZTQgLkCNw3oqu8dxpE9jKCu9+6KMsx5cQMy/GFgr0GITysBId4WwkplyjwDDVOnEIVggxQINqg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@rolldown/binding-win32-x64-msvc@1.4.0':
-    resolution: {integrity: sha512-5o9rlhYacTJjg6lmW/FxDNzVUhXja0OIsEZ0eexT5aauCaFlWu4bv5zCt2ZcXq3Wq2C6RWSEHjBemldmwIOj4A==}
+  '@rolldown/binding-win32-x64-msvc@1.5.0':
+    resolution: {integrity: sha512-K4ETC5HlCFoQDsjSMSvOivUhOMT77y6AAj97kdFDfvNwZGhmtR2AUwib6ZaNtARMOTegEMfqLk7tjolf71F/Uw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -1266,8 +1266,8 @@ packages:
     engines: {node: '>= 0.4'}
     hasBin: true
 
-  rolldown@1.4.0:
-    resolution: {integrity: sha512-Ta8smLdthVphb6Zmlyv4YisqDiIYDEbBq1YredOKKeZ2BiA20iQNdXH2Ox6k8y0g+sqH3JOu46rvnaU2MmO8nQ==}
+  rolldown@1.5.0:
+    resolution: {integrity: sha512-ez64VGV/ITbPaqBH6naHc571LGSRDXsEneQjnN1UrA/9JUjQloQCw6M4HVgfUsfI7pcTwwrOmfoIna9zdzBAPw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -1439,8 +1439,8 @@ packages:
       vite:
         optional: true
 
-  vite@8.4.3:
-    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
+  vite@8.4.4:
+    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1677,7 +1677,7 @@ snapshots:
       magic-string: 0.30.21
       peggy: 5.1.0
       typescript: 6.0.3
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -1700,17 +1700,17 @@ snapshots:
       pixi.js: 8.23.0
       rxjs: 7.8.2
 
-  '@canvasengine/testing@2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@canvasengine/testing@2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
       rxjs: 7.8.2
-      vitest: 4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      vitest: 4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
 
-  '@canvasengine/testing@2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@canvasengine/testing@2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
       rxjs: 7.8.2
-      vitest: 5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      vitest: 5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
 
   '@canvasengine/tiled@2.4.1':
     dependencies:
@@ -1873,7 +1873,7 @@ snapshots:
   '@microsoft/tsdoc@0.16.0':
     optional: true
 
-  '@oxc-project/types@0.161.0': {}
+  '@oxc-project/types@0.162.0': {}
 
   '@peggyjs/from-mem@3.1.3':
     dependencies:
@@ -1899,54 +1899,54 @@ snapshots:
       - '@types/react'
     optional: true
 
-  '@rolldown/binding-android-arm-eabi@1.4.0':
+  '@rolldown/binding-android-arm-eabi@1.5.0':
     optional: true
 
-  '@rolldown/binding-android-arm64@1.4.0':
+  '@rolldown/binding-android-arm64@1.5.0':
     optional: true
 
-  '@rolldown/binding-darwin-arm64@1.4.0':
+  '@rolldown/binding-darwin-arm64@1.5.0':
     optional: true
 
-  '@rolldown/binding-darwin-x64@1.4.0':
+  '@rolldown/binding-darwin-x64@1.5.0':
     optional: true
 
-  '@rolldown/binding-freebsd-x64@1.4.0':
+  '@rolldown/binding-freebsd-x64@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-arm-gnueabihf@1.4.0':
+  '@rolldown/binding-linux-arm-gnueabihf@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-arm64-gnu@1.4.0':
+  '@rolldown/binding-linux-arm64-gnu@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-arm64-musl@1.4.0':
+  '@rolldown/binding-linux-arm64-musl@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-ppc64-gnu@1.4.0':
+  '@rolldown/binding-linux-ppc64-gnu@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-s390x-gnu@1.4.0':
+  '@rolldown/binding-linux-s390x-gnu@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-x64-gnu@1.4.0':
+  '@rolldown/binding-linux-x64-gnu@1.5.0':
     optional: true
 
-  '@rolldown/binding-linux-x64-musl@1.4.0':
+  '@rolldown/binding-linux-x64-musl@1.5.0':
     optional: true
 
-  '@rolldown/binding-openharmony-arm64@1.4.0':
+  '@rolldown/binding-openharmony-arm64@1.5.0':
     optional: true
 
-  '@rolldown/binding-wasm32-wasi@1.4.0':
+  '@rolldown/binding-wasm32-wasi@1.5.0':
     dependencies:
-      '@oxc-project/types': 0.161.0
+      '@oxc-project/types': 0.162.0
     optional: true
 
-  '@rolldown/binding-win32-arm64-msvc@1.4.0':
+  '@rolldown/binding-win32-arm64-msvc@1.5.0':
     optional: true
 
-  '@rolldown/binding-win32-x64-msvc@1.4.0':
+  '@rolldown/binding-win32-x64-msvc@1.5.0':
     optional: true
 
   '@rolldown/pluginutils@1.0.1': {}
@@ -2034,20 +2034,20 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.59.0':
     optional: true
 
-  '@rpgjs/action-battle@5.3.2(73281644ad8516d70e0336434a1814c5)':
+  '@rpgjs/action-battle@5.3.2(0f6361cfeb9184ded3876c6456013fd0)':
     dependencies:
       '@canvasengine/presets': 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
-      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
-      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.4.0)(rollup@4.59.0)
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.5.0)(rollup@4.59.0)
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
 
-  '@rpgjs/client@5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/client@5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       '@canvasengine/presets': 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/ui-css': 5.3.1
       '@signe/di': 3.1.1
       '@signe/room': 3.3.0(react@19.2.4)
@@ -2061,11 +2061,11 @@ snapshots:
       - react
       - vitest
 
-  '@rpgjs/client@5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/client@5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       '@canvasengine/presets': 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/ui-css': 5.3.1
       '@signe/di': 3.1.1
       '@signe/room': 3.3.0(react@19.2.4)
@@ -2095,13 +2095,13 @@ snapshots:
 
   '@rpgjs/render-map2d@5.1.0': {}
 
-  '@rpgjs/server@5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/server@5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       '@canvasengine/tiled': 2.4.1
       '@rpgjs/common': 5.3.2(react@19.2.4)
       '@rpgjs/database': 4.3.0
       '@rpgjs/physic': 5.1.2
-      '@rpgjs/testing': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/testing': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@signe/di': 3.1.1
       '@signe/reactive': 3.2.0
       '@signe/room': 3.3.0(react@19.2.4)
@@ -2115,13 +2115,13 @@ snapshots:
       - react
       - vitest
 
-  '@rpgjs/server@5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/server@5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
       '@canvasengine/tiled': 2.4.1
       '@rpgjs/common': 5.3.2(react@19.2.4)
       '@rpgjs/database': 4.3.0
       '@rpgjs/physic': 5.1.2
-      '@rpgjs/testing': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/testing': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@signe/di': 3.1.1
       '@signe/reactive': 3.2.0
       '@signe/room': 3.3.0(react@19.2.4)
@@ -2135,24 +2135,24 @@ snapshots:
       - react
       - vitest
 
-  '@rpgjs/studio@5.5.2(555f23164842bec5ed5844b0205b6ef6)':
+  '@rpgjs/studio@5.5.2(61c1be94a21f54385e96bedfdb77d9ee)':
     dependencies:
       '@canvasengine/presets': 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
-      '@rpgjs/action-battle': 5.3.2(73281644ad8516d70e0336434a1814c5)
-      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/action-battle': 5.3.2(0f6361cfeb9184ded3876c6456013fd0)
+      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common': 5.3.2(react@19.2.4)
       '@rpgjs/render-map2d': 5.1.0
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
-      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.4.0)(rollup@4.59.0)
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.5.0)(rollup@4.59.0)
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
       json-schema-to-ts: 3.1.1
 
-  '@rpgjs/testing@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/testing@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
-      '@canvasengine/testing': 2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
-      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@canvasengine/testing': 2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@signe/di': 3.1.1
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
       rxjs: 7.8.2
@@ -2164,12 +2164,12 @@ snapshots:
       - react
       - vitest
 
-  '@rpgjs/testing@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))':
+  '@rpgjs/testing@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))':
     dependencies:
-      '@canvasengine/testing': 2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
-      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@canvasengine/testing': 2.4.1(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@signe/di': 3.1.1
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
       rxjs: 7.8.2
@@ -2181,19 +2181,19 @@ snapshots:
       - react
       - vitest
 
-  '@rpgjs/tiledmap@5.0.4(73281644ad8516d70e0336434a1814c5)':
+  '@rpgjs/tiledmap@5.0.4(0f6361cfeb9184ded3876c6456013fd0)':
     dependencies:
       '@canvasengine/presets': 2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)
       '@canvasengine/tiled': 2.4.1
-      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/client': 5.5.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@rpgjs/common': 5.3.2(react@19.2.4)
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
-      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.4.0)(rollup@4.59.0)
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/vite': 5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.5.0)(rollup@4.59.0)
       canvasengine: 2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)
 
   '@rpgjs/ui-css@5.3.1': {}
 
-  '@rpgjs/vite@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.4.0)(rollup@4.59.0)':
+  '@rpgjs/vite@5.0.7(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(@types/react@19.2.14)(esbuild@0.27.3)(hono@4.12.2)(pixi.js@8.23.0)(react@19.2.4)(rolldown@1.5.0)(rollup@4.59.0)':
     dependencies:
       '@babel/generator': 7.29.7
       '@babel/parser': 7.29.7
@@ -2203,7 +2203,7 @@ snapshots:
       '@canvasengine/tiled': 2.4.1
       '@hono/vite-dev-server': 0.26.0(hono@4.12.2)
       '@iarna/toml': 2.2.5
-      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)))
+      '@rpgjs/server': 5.4.2(@canvasengine/presets@2.6.0(canvasengine@2.6.0(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4))(pixi.js@8.23.0))(@types/react@19.2.14)(pixi.js@8.23.0)(react@19.2.4)(vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)))
       '@signe/di': 3.1.1
       '@signe/reactive': 3.2.0
       '@signe/room': 3.3.0(react@19.2.4)
@@ -2216,9 +2216,9 @@ snapshots:
       picocolors: 1.1.1
       rxjs: 7.8.2
       typescript: 6.0.3
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
-      vite-plugin-dts: 5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.4.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
-      vitest: 4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
+      vite-plugin-dts: 5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.5.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
+      vitest: 4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
       ws: 8.21.0
     transitivePeerDependencies:
       - '@canvasengine/presets'
@@ -2369,22 +2369,22 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.9(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))':
+  '@vitest/mocker@4.1.9(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))':
     dependencies:
       '@vitest/spy': 4.1.9
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
 
-  '@vitest/mocker@5.1.2(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))':
+  '@vitest/mocker@5.1.2(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
 
   '@vitest/pretty-format@4.1.9':
     dependencies:
@@ -2867,27 +2867,27 @@ snapshots:
       supports-preserve-symlinks-flag: 1.0.0
     optional: true
 
-  rolldown@1.4.0:
+  rolldown@1.5.0:
     dependencies:
-      '@oxc-project/types': 0.161.0
+      '@oxc-project/types': 0.162.0
       '@rolldown/pluginutils': 1.0.1
     optionalDependencies:
-      '@rolldown/binding-android-arm-eabi': 1.4.0
-      '@rolldown/binding-android-arm64': 1.4.0
-      '@rolldown/binding-darwin-arm64': 1.4.0
-      '@rolldown/binding-darwin-x64': 1.4.0
-      '@rolldown/binding-freebsd-x64': 1.4.0
-      '@rolldown/binding-linux-arm-gnueabihf': 1.4.0
-      '@rolldown/binding-linux-arm64-gnu': 1.4.0
-      '@rolldown/binding-linux-arm64-musl': 1.4.0
-      '@rolldown/binding-linux-ppc64-gnu': 1.4.0
-      '@rolldown/binding-linux-s390x-gnu': 1.4.0
-      '@rolldown/binding-linux-x64-gnu': 1.4.0
-      '@rolldown/binding-linux-x64-musl': 1.4.0
-      '@rolldown/binding-openharmony-arm64': 1.4.0
-      '@rolldown/binding-wasm32-wasi': 1.4.0
-      '@rolldown/binding-win32-arm64-msvc': 1.4.0
-      '@rolldown/binding-win32-x64-msvc': 1.4.0
+      '@rolldown/binding-android-arm-eabi': 1.5.0
+      '@rolldown/binding-android-arm64': 1.5.0
+      '@rolldown/binding-darwin-arm64': 1.5.0
+      '@rolldown/binding-darwin-x64': 1.5.0
+      '@rolldown/binding-freebsd-x64': 1.5.0
+      '@rolldown/binding-linux-arm-gnueabihf': 1.5.0
+      '@rolldown/binding-linux-arm64-gnu': 1.5.0
+      '@rolldown/binding-linux-arm64-musl': 1.5.0
+      '@rolldown/binding-linux-ppc64-gnu': 1.5.0
+      '@rolldown/binding-linux-s390x-gnu': 1.5.0
+      '@rolldown/binding-linux-x64-gnu': 1.5.0
+      '@rolldown/binding-linux-x64-musl': 1.5.0
+      '@rolldown/binding-openharmony-arm64': 1.5.0
+      '@rolldown/binding-wasm32-wasi': 1.5.0
+      '@rolldown/binding-win32-arm64-msvc': 1.5.0
+      '@rolldown/binding-win32-x64-msvc': 1.5.0
 
   rollup@4.59.0:
     dependencies:
@@ -3005,7 +3005,7 @@ snapshots:
   universalify@2.0.1:
     optional: true
 
-  unplugin-dts@1.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.4.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)):
+  unplugin-dts@1.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.5.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)):
     dependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.59.0)
       '@volar/typescript': 2.4.28
@@ -3020,9 +3020,9 @@ snapshots:
     optionalDependencies:
       '@microsoft/api-extractor': 7.57.5(@types/node@25.9.4)
       esbuild: 0.27.3
-      rolldown: 1.4.0
+      rolldown: 1.5.0
       rollup: 4.59.0
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -3033,13 +3033,13 @@ snapshots:
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
 
-  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.4.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)):
+  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.5.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)):
     dependencies:
-      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.4.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.57.5(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.5.0)(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
     optionalDependencies:
       '@microsoft/api-extractor': 7.57.5(@types/node@25.9.4)
       rollup: 4.59.0
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
     transitivePeerDependencies:
       - '@rspack/core'
       - '@vue/language-core'
@@ -3049,12 +3049,12 @@ snapshots:
       - typescript
       - webpack
 
-  vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3):
+  vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
       postcss: 8.5.35
-      rolldown: 1.4.0
+      rolldown: 1.5.0
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 25.9.4
@@ -3067,10 +3067,10 @@ snapshots:
       cssfontparser: 1.2.1
       parse-color: 1.0.0
 
-  vitest@4.1.9(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)):
+  vitest@4.1.9(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)):
     dependencies:
       '@vitest/expect': 4.1.9
-      '@vitest/mocker': 4.1.9(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      '@vitest/mocker': 4.1.9(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
       '@vitest/pretty-format': 4.1.9
       '@vitest/runner': 4.1.9
       '@vitest/snapshot': 4.1.9
@@ -3087,17 +3087,17 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.1.0
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 25.9.4
     transitivePeerDependencies:
       - msw
 
-  vitest@5.1.2(@types/node@25.9.4)(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3)):
+  vitest@5.1.2(@types/node@25.9.4)(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.3(@types/node@25.9.4)(esbuild@0.27.3))
+      '@vitest/mocker': 5.1.2(vite@8.4.4(@types/node@25.9.4)(esbuild@0.27.3))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3108,7 +3108,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.3(@types/node@25.9.4)(esbuild@0.27.3)
+      vite: 8.4.4(@types/node@25.9.4)(esbuild@0.27.3)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 25.9.4

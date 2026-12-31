@@ -11,14 +11,14 @@
   "license": "MIT",
   "description": "",
   "devDependencies": {
-    "@canvasengine/compiler": "2.5.1",
+    "@canvasengine/compiler": "2.6.0",
     "@rpgjs/testing": "5.0.8",
     "@rpgjs/vite": "5.0.8",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@canvasengine/presets": "2.6.2",
+    "@canvasengine/presets": "2.7.0",
     "@rpgjs/action-battle": "5.3.3",
     "@rpgjs/client": "5.6.0",
     "@rpgjs/common": "5.4.0",
@@ -27,7 +27,7 @@
     "@rpgjs/ui-css": "5.3.1",
     "@rpgjs/studio": "5.6.0",
     "@signe/di": "^3.1.1",
-    "canvasengine": "2.7.1",
+    "canvasengine": "2.8.0",
     "pixi.js": "8.24.0",
     "vite-plugin-dts": "^5.1.2"
   },

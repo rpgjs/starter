@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@canvasengine/presets':
-        specifier: 2.6.2
-        version: 2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+        specifier: 2.7.0
+        version: 2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@rpgjs/action-battle':
         specifier: 5.3.3
-        version: 5.3.3(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))
+        version: 5.3.3(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))
       '@rpgjs/client':
         specifier: 5.6.0
-        version: 5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+        version: 5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@rpgjs/common':
         specifier: 5.4.0
         version: 5.4.0
@@ -25,7 +25,7 @@ importers:
         version: 5.5.0
       '@rpgjs/tiledmap':
         specifier: 5.0.4
-        version: 5.0.4(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))
+        version: 5.0.4(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))
       '@rpgjs/ui-css':
         specifier: 5.3.1
         version: 5.3.1
@@ -36,15 +36,15 @@ importers:
         specifier: ^3.1.1
         version: 3.1.1
       canvasengine:
-        specifier: 2.7.1
-        version: 2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
+        specifier: 2.8.0
+        version: 2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
       pixi.js:
         specifier: ^8.24.0
         version: 8.24.0
     devDependencies:
       '@canvasengine/compiler':
-        specifier: 2.5.1
-        version: 2.5.1(@types/node@25.9.4)(esbuild@0.27.3)
+        specifier: 2.6.0
+        version: 2.6.0(@types/node@25.9.4)(esbuild@0.27.3)
       '@vitejs/plugin-vue':
         specifier: ^6.1.2
         version: 6.1.2(vite@8.4.6(@types/node@25.9.4)(esbuild@0.27.3))(vue@3.5.28(typescript@6.0.3))
@@ -102,11 +102,11 @@ packages:
   '@canvasengine/compiler@2.5.0':
     resolution: {integrity: sha512-CirVoSlxayO60hn43W05E/txO8RMhwOg+r/ZmuYPk43RhbFOcwGECeOLvmQ1hXzZj0WR2+ydFrcxBGW2lYnZcg==}
 
-  '@canvasengine/compiler@2.5.1':
-    resolution: {integrity: sha512-KVjvvnR0vpLNefEHLiGSdin8gwQdUM7nHV7OXtI2GLwe6CqCftMcQlxzBJWAWk8T7l5d2s6zpd7bH2YR4rlxdg==}
+  '@canvasengine/compiler@2.6.0':
+    resolution: {integrity: sha512-NqbdRuzbZVe966L5PNZtzRXxG7Olkh+Sn68Edo0wb9QNE2+WduroFwsacW6u2qmUcidrPemQBqJimri+8DuEiA==}
 
-  '@canvasengine/presets@2.6.2':
-    resolution: {integrity: sha512-BLS62BV6Nh3laus/34myxfN/9f7Noc3r5Jw9rpcsRdVABzRzB/hXZ41EIeVKB3b78f0jKHyvOSqGxfzX6Pt7pw==}
+  '@canvasengine/presets@2.7.0':
+    resolution: {integrity: sha512-mPfX2AVpN5Y0WN8qXz0iKkPkQYCNHDInvdUpx5AHlt2T5pwRHwzEuMAE25bCZv6UUskSkKUbYYWuprjm2fb4GA==}
     peerDependencies:
       canvasengine: ^2.1.1
       pixi.js: ^8.19.0
@@ -838,8 +838,8 @@ packages:
   buffer@6.0.3:
     resolution: {integrity: sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA==}
 
-  canvasengine@2.7.1:
-    resolution: {integrity: sha512-x2bfHeufM4Gs084BAAkMS5E3IXsgNVxazYouRSPf3+LzKxFm+XpG2d4hkS1990o6rmZRByyxE8nbznxe4mneaw==}
+  canvasengine@2.8.0:
+    resolution: {integrity: sha512-yzrnccJk8oxjhmK9pvBIj3upNy49dr+hpTuR/LOlcgLvwjYcLuV7oyjDdx+O8AVKym+Zs3yD281hm5MCUIipNQ==}
     peerDependencies:
       pixi.js: ^8.19.0
 
@@ -1595,7 +1595,7 @@ snapshots:
       - tsx
       - yaml
 
-  '@canvasengine/compiler@2.5.1(@types/node@25.9.4)(esbuild@0.27.3)':
+  '@canvasengine/compiler@2.6.0(@types/node@25.9.4)(esbuild@0.27.3)':
     dependencies:
       acorn: 8.17.0
       lightningcss: 1.33.0
@@ -1617,11 +1617,11 @@ snapshots:
       - tsx
       - yaml
 
-  '@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)':
+  '@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)':
     dependencies:
       '@canvasengine/tiled': 2.4.2
       '@canvasengine/tilemap': 5.0.3(pixi.js@8.24.0)
-      canvasengine: 2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
+      canvasengine: 2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
       pixi.js: 8.24.0
       rxjs: 7.8.2
 
@@ -1951,25 +1951,25 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.57.1':
     optional: true
 
-  '@rpgjs/action-battle@5.3.3(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))':
+  '@rpgjs/action-battle@5.3.3(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))':
     dependencies:
-      '@canvasengine/presets': 2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
-      '@rpgjs/client': 5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+      '@canvasengine/presets': 2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+      '@rpgjs/client': 5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@rpgjs/common': 5.4.0
       '@rpgjs/server': 5.5.0
       '@rpgjs/vite': 5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1)
-      canvasengine: 2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
+      canvasengine: 2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
 
-  '@rpgjs/client@5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)':
+  '@rpgjs/client@5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)':
     dependencies:
-      '@canvasengine/presets': 2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+      '@canvasengine/presets': 2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@rpgjs/common': 5.4.0
       '@rpgjs/server': 5.5.0
       '@rpgjs/ui-css': 5.3.1
       '@signe/di': 3.1.1
       '@signe/room': 3.3.0
       '@signe/sync': 3.2.0
-      canvasengine: 2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
+      canvasengine: 2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
       pixi-filters: 6.1.5(pixi.js@8.24.0)
       pixi.js: 8.24.0
       rxjs: 7.8.2
@@ -1999,15 +1999,15 @@ snapshots:
       rxjs: 7.8.2
       zod: 4.4.3
 
-  '@rpgjs/tiledmap@5.0.4(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))':
+  '@rpgjs/tiledmap@5.0.4(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/client@5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(@rpgjs/common@5.4.0)(@rpgjs/server@5.5.0)(@rpgjs/vite@5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))':
     dependencies:
-      '@canvasengine/presets': 2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+      '@canvasengine/presets': 2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@canvasengine/tiled': 2.4.1
-      '@rpgjs/client': 5.6.0(@canvasengine/presets@2.6.2(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
+      '@rpgjs/client': 5.6.0(@canvasengine/presets@2.7.0(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0))(canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4))(pixi.js@8.24.0)
       '@rpgjs/common': 5.4.0
       '@rpgjs/server': 5.5.0
       '@rpgjs/vite': 5.0.8(@microsoft/api-extractor@7.56.3(@types/node@25.9.4))(esbuild@0.27.3)(rolldown@1.6.0)(rollup@4.57.1)
-      canvasengine: 2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
+      canvasengine: 2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4)
 
   '@rpgjs/ui-css@5.3.1': {}
 
@@ -2333,7 +2333,7 @@ snapshots:
       base64-js: 1.5.1
       ieee754: 1.2.1
 
-  canvasengine@2.7.1(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4):
+  canvasengine@2.8.0(@types/react@19.2.14)(pixi.js@8.24.0)(react@19.2.4):
     dependencies:
       '@barvynkoa/particle-emitter': 0.0.1(pixi.js@8.24.0)
       '@chenglou/pretext': 0.0.6
